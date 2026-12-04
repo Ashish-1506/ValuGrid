@@ -11,19 +11,19 @@ ValuGrid combines precision-28 Python `Decimal` valuation, normalized SQLite sto
 ```mermaid
 flowchart LR
     subgraph Inputs
-        POS[Front Office Desk Positions<br/>CSV]
-        QUO[Independent Market Quotes<br/>CSV]
-        TOL[Tolerance Rules<br/>JSON]
+        POS["Front Office Desk Positions<br/>CSV"]
+        QUO["Independent Market Quotes<br/>CSV"]
+        TOL["Tolerance Rules<br/>JSON"]
     end
 
-    VALID[Loader and Frozen<br/>Pydantic v2 Models]
-    ENGINE[Python Decimal Engine<br/>IPV | Bid-Offer FVA | Stale PVA | Level-3 PVA]
-    STORE[SQLite Control Store<br/>valuation_runs | desk_positions | market_quotes<br/>tolerance_rules | valuation_results]
-    AUDIT[audit_log<br/>BEFORE UPDATE / DELETE triggers]
-    VIEWS[vw_desk_summary<br/>vw_red_amber_exceptions]
-    XLSX[openpyxl Four-Tab Excel Pack]
-    SIDE[JSON Summary<br/>CSV Exception Feed]
-    VBA[ValuGrid_Control_Pack.xlsm<br/>modMainController | modDBBridge | modAuditSignOff]
+    VALID["Loader and Frozen<br/>Pydantic v2 Models"]
+    ENGINE["Python Decimal Engine<br/>IPV | Bid-Offer FVA | Stale PVA | Level-3 PVA"]
+    STORE["SQLite Control Store<br/>valuation_runs | desk_positions | market_quotes<br/>tolerance_rules | valuation_results"]
+    AUDIT["audit_log<br/>BEFORE UPDATE / DELETE triggers"]
+    VIEWS["vw_desk_summary<br/>vw_red_amber_exceptions"]
+    XLSX["openpyxl Four-Tab Excel Pack"]
+    SIDE["JSON Summary<br/>CSV Exception Feed"]
+    VBA["ValuGrid_Control_Pack.xlsm<br/>modMainController | modDBBridge | modAuditSignOff"]
 
     POS --> VALID
     QUO --> VALID
