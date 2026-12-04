@@ -1,0 +1,110 @@
+[
+  {
+    "asset_class": "RATES_SWAP",
+    "fair_value_level": "LEVEL_1",
+    "green_bps": "5",
+    "amber_bps": "15",
+    "max_quote_age_hours": "24",
+    "stale_penalty_bps": "25",
+    "level3_model_bps": "0"
+  },
+  {
+    "asset_class": "RATES_SWAP",
+    "fair_value_level": "LEVEL_2",
+    "green_bps": "5",
+    "amber_bps": "15",
+    "max_quote_age_hours": "24",
+    "stale_penalty_bps": "25",
+    "level3_model_bps": "0"
+  },
+  {
+    "asset_class": "RATES_SWAP",
+    "fair_value_level": "LEVEL_3",
+    "green_bps": "10",
+    "amber_bps": "30",
+    "max_quote_age_hours": "24",
+    "stale_penalty_bps": "25",
+    "level3_model_bps": "20"
+  },
+  {
+    "asset_class": "FX_FORWARD",
+    "fair_value_level": "LEVEL_1",
+    "green_bps": "5",
+    "amber_bps": "15",
+    "max_quote_age_hours": "24",
+    "stale_penalty_bps": "25",
+    "level3_model_bps": "0"
+  },
+  {
+    "asset_class": "FX_FORWARD",
+    "fair_value_level": "LEVEL_2",
+    "green_bps": "5",
+    "amber_bps": "15",
+    "max_quote_age_hours": "24",
+    "stale_penalty_bps": "25",
+    "level3_model_bps": "0"
+  },
+  {
+    "asset_class": "FX_FORWARD",
+    "fair_value_level": "LEVEL_3",
+    "green_bps": "10",
+    "amber_bps": "30",
+    "max_quote_age_hours": "24",
+    "stale_penalty_bps": "25",
+    "level3_model_bps": "20"
+  },
+  {
+    "asset_class": "CORP_BOND",
+    "fair_value_level": "LEVEL_1",
+    "green_bps": "5",
+    "amber_bps": "15",
+    "max_quote_age_hours": "24",
+    "stale_penalty_bps": "25",
+    "level3_model_bps": "0"
+  },
+  {
+    "asset_class": "CORP_BOND",
+    "fair_value_level": "LEVEL_2",
+    "green_bps": "5",
+    "amber_bps": "15",
+    "max_quote_age_hours": "24",
+    "stale_penalty_bps": "25",
+    "level3_model_bps": "0"
+  },
+  {
+    "asset_class": "CORP_BOND",
+    "fair_value_level": "LEVEL_3",
+    "green_bps": "10",
+    "amber_bps": "30",
+    "max_quote_age_hours": "24",
+    "stale_penalty_bps": "25",
+    "level3_model_bps": "20"
+  },
+  {
+    "asset_class": "EQUITY_OPTION",
+    "fair_value_level": "LEVEL_1",
+    "green_bps": "5",
+    "amber_bps": "15",
+    "max_quote_age_hours": "24",
+    "stale_penalty_bps": "25",
+    "level3_model_bps": "0"
+  },
+  {
+    "asset_class": "EQUITY_OPTION",
+    "fair_value_level": "LEVEL_2",
+    "green_bps": "5",
+    "amber_bps": "15",
+    "max_quote_age_hours": "24",
+    "stale_penalty_bps": "25",
+    "level3_model_bps": "0"
+  },
+  {
+    "asset_class": "EQUITY_OPTION",
+    "fair_value_level": "LEVEL_3",
+    "green_bps": "10",
+    "amber_bps": "30",
+    "max_quote_age_hours": "24",
+    "stale_penalty_bps": "25",
+    "level3_model_bps": "20"
+  }
+]
